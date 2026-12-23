@@ -1,0 +1,3 @@
+(library
+ (name kilohinta)
+ (public_name kilohinta))
